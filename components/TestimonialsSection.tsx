@@ -89,7 +89,7 @@ export default function TestimonialsSection() {
             <AnimatePresence mode="wait">
               <motion.div
                 key={currentIndex}
-                className="relative w-full h-[500px] sm:h-[600px] md:h-[700px]"
+                className="relative w-full h-[400px] sm:h-[500px] md:h-[500px] lg:h-[550px]"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
